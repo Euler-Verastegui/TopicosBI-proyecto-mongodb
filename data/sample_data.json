@@ -1,0 +1,56 @@
+{
+  "editores": [
+    { "_id": "ed_01", "nombre": "Sudamericana", "pais": "Argentina" },
+    { "_id": "ed_02", "nombre": "Secker & Warburg", "pais": "Reino Unido" },
+    { "_id": "ed_03", "nombre": "Ballantine Books", "pais": "EE.UU." },
+    { "_id": "ed_04", "nombre": "Chilton Books", "pais": "EE.UU." },
+    { "_id": "ed_05", "nombre": "Santillana", "pais": "España" }
+  ],
+  "libros": [
+    {
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "anio": 1967,
+      "categorias": ["realismo mágico", "novela"],
+      "stock": 4,
+      "prestado": false,
+      "editor_id": "ed_01"
+    },
+    {
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "anio": 1949,
+      "categorias": ["distopía", "ciencia ficción", "política"],
+      "stock": 3,
+      "prestado": true,
+      "editor_id": "ed_02"
+    },
+    {
+      "titulo": "Fahrenheit 451",
+      "autor": "Ray Bradbury",
+      "anio": 1953,
+      "categorias": ["ciencia ficción", "distopía"],
+      "stock": 5,
+      "prestado": false,
+      "editor_id": "ed_03"
+    },
+    {
+      "titulo": "Dune",
+      "autor": "Frank Herbert",
+      "anio": 1965,
+      "categorias": ["ciencia ficción", "política", "religión"],
+      "stock": 2,
+      "prestado": false,
+      "editor_id": "ed_04"
+    },
+    {
+      "titulo": "La ciudad y los perros",
+      "autor": "Mario Vargas Llosa",
+      "anio": 1963,
+      "categorias": ["novela", "clásico"],
+      "stock": 3,
+      "prestado": false,
+      "editor_id": "ed_05"
+    }
+  ]
+}
