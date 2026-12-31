@@ -28,3 +28,7 @@ Proyecto académico de **Tópicos en BI** que demuestra la conexión, operacione
    python notebook/connect.py
    python notebook/inserts.py
    ```
+   ---
+
+© 2026 Leonard Euler Verástegui De La Cruz.  
+Este trabajo está bajo una licencia [Creative Commons Attribution 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/deed.es).
