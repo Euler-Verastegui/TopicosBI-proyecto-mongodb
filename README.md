@@ -13,3 +13,18 @@ Proyecto académico de **Tópicos en BI** que demuestra la conexión, operacione
 1. Crear entorno virtual:
    ```bash
    py -m venv myenv
+   ```
+2. Activar entorno virtual (Git Bash en Windows):
+   ```bash
+   source myenv/Scripts/activate
+   ```
+3. Instalar dependencias:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Configurar credenciales: copiar `.env.example` a `.env` y ajustar la URI de MongoDB (`MONGODB_URI` y `MONGODB_NAME`).
+5. Ejecutar scripts de prueba:
+   ```bash
+   python notebook/connect.py
+   python notebook/inserts.py
+   ```
